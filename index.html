@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>IDE SIM - VSCode Mini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main">
+    <div id="sidebar">
+        <h3>Files</h3>
+        <ul id="fileList"></ul>
+        <button id="addFileBtn">+ Add File</button>
+    </div>
+
+    <div id="editorWrapper">
+        <div id="lineNumbers"></div>
+        <div id="highlightLayer"></div>
+        <div id="editor" contenteditable="true" spellcheck="false"></div>
+
+        <div id="autocomplete" class="hidden"></div>
+    </div>
+
+    <div id="runBar">
+        <button id="runBtn">Run</button>
+        <span id="filenameBar"></span>
+    </div>
+
+    <div id="terminal"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
